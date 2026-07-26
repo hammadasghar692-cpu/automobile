@@ -1,0 +1,6 @@
+{
+  "name": "AutoDecor Hub",
+  "description": "World-class luxury automobile accessories e-commerce platform featuring high-end catalog, live search, vehicle fitment finder, cart, checkout, user and admin dashboards, order tracking, and SEO optimization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
